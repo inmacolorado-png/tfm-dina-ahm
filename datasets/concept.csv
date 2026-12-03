@@ -1,0 +1,14 @@
+level_cod;level_name;concept_cod;concept_name;concept_desc;prerequisites
+1;Fundamentos y distribuciones muestrales;c01;Conceptos básicos de inferencia estadística;Tipos de muestreo, estructura de datos (filas-individuos), población/muestra, parámetro/estadístico;
+1;Fundamentos y distribuciones muestrales;c02;Distribuciones muestrales;"Distribución muestral de la media, proporción y varianza; Teorema del Límite Central y cálculo de probabilidades muestrales.";c01
+1;Fundamentos y distribuciones muestrales;c03;Estimación puntual y propiedades de los estimadores;Estimación puntual, propiedades de los estimadores (insesgadez, eficiencia, suficiencia, consistencia);c01
+1;Fundamentos y distribuciones muestrales;c04;Estimación por intervalos de confianza;Intervalos de confianza (amplitud, error máximo, precisión, tamaño muestral para un IC);c02
+2;Núcleo del contraste de hipótesis;c05;Fundamentos del contraste de hipótesis;Formulación de H0 y H1, direccionalidad (unilateral / bilateral) y estadístico de contraste;c03, c04
+2;Núcleo del contraste de hipótesis;c06;Errores de decisión, riesgo y potencia;Errores Tipo I (alpha) y Tipo II (beta), precisión deseada y potencia estadística (1-beta).;c05
+2;Núcleo del contraste de hipótesis;c07;Regla de decisión, significación y formato APA;Nivel crítico (p-valor), regla de decisión (p < alpha rechazar H0), significación estadística y formato APA (estructura la decisión);c05
+2;Núcleo del contraste de hipótesis;c08;Comprobación de supuestos y pruebas no paramétricas;Normalidad (Shapiro-Wilk), Homocedasticidad (Levene), Esfericidad (Mauchly) y alternativas no paramétricas (Mann-Whitney, Kruskal-Wallis, Wilcoxon, Friedman).;c05, c07
+2;Núcleo del contraste de hipótesis;c09;Tamaño del efecto y relevancia práctica;Relevancia práctica y magnitud del efecto (d de Cohen, eta2, V de Cramer, R2, etc.).;c05, c06, c07
+3;Pruebas específicas e inferencia aplicada;c10;Contrastes de medias y ANOVA;t de Student (1 muestra, 2 independientes, 2 relacionadas), ANOVA entre e intra (medidas repetidas) y pruebas post-hoc (Tukey, Bonferroni, Games-Howell).;c05, c07, c08, c09
+3;Pruebas específicas e inferencia aplicada;c11;Pruebas cualitativas ;Chi-cuadrado (chi2) de independencia y ajuste, tablas cruzadas y prueba de McNemar;c05, c07, c08, c09
+3;Pruebas específicas e inferencia aplicada;c12;Asociación y predicción cuantitativa;Correlación de Pearson y Spearman, Regresión lineal simple y múltiple (R2, no colinealidad);c05, c07, c08, c09
+3;Pruebas específicas e inferencia aplicada;c13;Clasificación de técnicas multivariantes;Métodos de dependencia, interdependencia y estructurales;c10, c11, c12

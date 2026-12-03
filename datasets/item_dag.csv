@@ -1,0 +1,275 @@
+acad_yanom;eval_moment;it_cod;concept_cod
+curso1;t1_intermedio;a1_a1_c1;c05
+curso1;t1_intermedio;a1_a2_c1;c01
+curso1;t1_intermedio;a1_a3_c1;c02, c05, c07
+curso1;t1_intermedio;a1_a4_c1;c06, c09
+curso1;t1_intermedio;a1_a5_c1;c04
+curso1;t1_intermedio;a1_a6_c1;c04
+curso1;t1_intermedio;a1_a7_c1;c04
+curso1;t1_intermedio;a1_a8_c1;c05
+curso1;t1_intermedio;a1_b1_c1;c05
+curso1;t1_intermedio;a1_b2_c1;c01
+curso1;t1_intermedio;a1_b3_c1;c02, c05, c07
+curso1;t1_intermedio;a1_b4_c1;c06, c09
+curso1;t1_intermedio;a1_b5_c1;c02, c04
+curso1;t1_intermedio;a1_b6_c1;c04
+curso1;t1_intermedio;a1_b7_c1;c04
+curso1;t1_intermedio;a1_b8_c1;c05
+curso1;t1_intermedio;a1_c1_c1;c01
+curso1;t1_intermedio;a1_c2_c1;c02, c05, c07
+curso1;t1_intermedio;a1_c3_c1;c05
+curso1;t1_intermedio;a1_c4_c1;c06, c09
+curso1;t1_intermedio;a1_c5_c1;c02, c04
+curso1;t1_intermedio;a1_c6_c1;c04
+curso1;t1_intermedio;a1_c7_c1;c04
+curso1;t1_intermedio;a1_c8_c1;c05
+curso1;t2_ordinaria;it01_c1;c01
+curso1;t2_ordinaria;it02_c1;c01
+curso1;t2_ordinaria;it03_c1;c07, c11
+curso1;t2_ordinaria;it04_c1;c07
+curso1;t2_ordinaria;it05_c1;c02
+curso1;t2_ordinaria;it06_c1;c08
+curso1;t2_ordinaria;it07_c1;c07, c10
+curso1;t2_ordinaria;it08_c1;c09
+curso1;t2_ordinaria;it09_c1;c07, c12
+curso1;t2_ordinaria;it10_c1;c09, c10
+curso1;t2_ordinaria;it11_c1;c07, c10
+curso1;t2_ordinaria;it12_c1;c08
+curso1;t2_ordinaria;it13_c1;c10
+curso1;t2_ordinaria;it14_c1;c05
+curso1;t2_ordinaria;it15_c1;c12
+curso1;t2_ordinaria;it16_c1;c12
+curso1;t2_ordinaria;it17_c1;c12
+curso1;t2_ordinaria;it18_c1;c07, c08, c09, c10
+curso1;t2_ordinaria;it19_c1;c04
+curso1;t2_ordinaria;it20_c1;c13
+curso1;t2_ordinaria;it21_c1;c01
+curso1;t2_ordinaria;it22_c1;c03
+curso1;t2_ordinaria;it23_c1;c10
+curso1;t2_ordinaria;it24_c1;c02, c05, c07
+curso1;t2_ordinaria;it25_c1;c04
+curso1;t3_extraordinaria;it01_c1_ext;c01
+curso1;t3_extraordinaria;it02_c1_ext;c01
+curso1;t3_extraordinaria;it03_c1_ext;c11
+curso1;t3_extraordinaria;it04_c1_ext;c07
+curso1;t3_extraordinaria;it05_c1_ext;c02
+curso1;t3_extraordinaria;it06_c1_ext;c05
+curso1;t3_extraordinaria;it07_c1_ext;c05
+curso1;t3_extraordinaria;it08_c1_ext;c07, c10
+curso1;t3_extraordinaria;it09_c1_ext;c07
+curso1;t3_extraordinaria;it10_c1_ext;c12
+curso1;t3_extraordinaria;it11_c1_ext;c08, c12
+curso1;t3_extraordinaria;it12_c1_ext;c07, c12
+curso1;t3_extraordinaria;it13_c1_ext;c02, c05, c12
+curso1;t3_extraordinaria;it14_c1_ext;c08, c10
+curso1;t3_extraordinaria;it15_c1_ext;c08, c10
+curso1;t3_extraordinaria;it16_c1_ext;c03
+curso1;t3_extraordinaria;it17_c1_ext;c07, c10
+curso1;t3_extraordinaria;it18_c1_ext;c09
+curso1;t3_extraordinaria;it19_c1_ext;c10
+curso1;t3_extraordinaria;it20_c1_ext;c13
+curso1;t3_extraordinaria;it21_c1_ext;c10
+curso1;t3_extraordinaria;it22_c1_ext;c08, c10
+curso1;t3_extraordinaria;it23_c1_ext;c04
+curso1;t3_extraordinaria;it24_c1_ext;c04
+curso1;t3_extraordinaria;it25_c1_ext;c04
+curso2;t2_ordinaria;it01_c2;c01
+curso2;t2_ordinaria;it02_c2;c07, c09, c11
+curso2;t2_ordinaria;it03_c2;c08
+curso2;t2_ordinaria;it04_c2;c08
+curso2;t2_ordinaria;it05_c2;c07, c09, c10
+curso2;t2_ordinaria;it06_c2;c07
+curso2;t2_ordinaria;it07_c2;c07, c10
+curso2;t2_ordinaria;it08_c2;c09
+curso2;t2_ordinaria;it09_c2;c09, c10
+curso2;t2_ordinaria;it10_c2;c07, c10
+curso2;t2_ordinaria;it11_c2;c06, c08
+curso2;t2_ordinaria;it12_c2;c12
+curso2;t2_ordinaria;it13_c2;c12
+curso2;t2_ordinaria;it14_c2;c01
+curso2;t2_ordinaria;it15_c2;c13
+curso2;t2_ordinaria;it16_c2;c03
+curso2;t2_ordinaria;it17_c2;c01, c04
+curso2;t2_ordinaria;it18_c2;c05
+curso2;t2_ordinaria;it19_c2;c08, c10
+curso2;t2_ordinaria;it20_c2;c02, c07, c12
+curso2;t2_ordinaria;it21_c2;c05, c12
+curso2;t2_ordinaria;it22_c2;c02, c07, c10
+curso2;t2_ordinaria;it23_c2;c04
+curso2;t2_ordinaria;it24_c2;c09
+curso2;t2_ordinaria;it25_c2;c06
+curso2;t3_extraordinaria;it01_c2_ext;c01
+curso2;t3_extraordinaria;it02_c2_ext;c13
+curso2;t3_extraordinaria;it03_c2_ext;c02
+curso2;t3_extraordinaria;it04_c2_ext;c04
+curso2;t3_extraordinaria;it05_c2_ext;c01, c03
+curso2;t3_extraordinaria;it06_c2_ext;c05, c12
+curso2;t3_extraordinaria;it07_c2_ext;c05, c06, c07
+curso2;t3_extraordinaria;it08_c2_ext;c02, c05, c07, c10
+curso2;t3_extraordinaria;it09_c2_ext;c02
+curso2;t3_extraordinaria;it10_c2_ext;c02
+curso2;t3_extraordinaria;it11_c2_ext;c10
+curso2;t3_extraordinaria;it12_c2_ext;c09
+curso2;t3_extraordinaria;it13_c2_ext;c09, c10
+curso2;t3_extraordinaria;it14_c2_ext;c08, c10
+curso2;t3_extraordinaria;it15_c2_ext;c07, c10
+curso2;t3_extraordinaria;it16_c2_ext;c07, c10
+curso2;t3_extraordinaria;it17_c2_ext;c08, c10
+curso2;t3_extraordinaria;it18_c2_ext;c12
+curso2;t3_extraordinaria;it19_c2_ext;c12
+curso2;t3_extraordinaria;it20_c2_ext;c07, c10
+curso2;t3_extraordinaria;it21_c2_ext;c07
+curso2;t3_extraordinaria;it22_c2_ext;c09
+curso2;t3_extraordinaria;it23_c2_ext;c07, c12
+curso2;t3_extraordinaria;it24_c2_ext;c09, c12
+curso2;t3_extraordinaria;it25_c2_ext;c12
+curso3;t2_ordinaria;it01_c3;c01
+curso3;t2_ordinaria;it02_c3;c07, c11
+curso3;t2_ordinaria;it03_c3;c09
+curso3;t2_ordinaria;it04_c3;c07, c08
+curso3;t2_ordinaria;it05_c3;c07, c10
+curso3;t2_ordinaria;it06_c3;c05
+curso3;t2_ordinaria;it07_c3;c07, c12
+curso3;t2_ordinaria;it08_c3;c08, c12
+curso3;t2_ordinaria;it09_c3;c07, c12
+curso3;t2_ordinaria;it10_c3;c10
+curso3;t2_ordinaria;it11_c3;c07, c08, c09, c10
+curso3;t2_ordinaria;it12_c3;c07, c10
+curso3;t2_ordinaria;it13_c3;c07, c10
+curso3;t2_ordinaria;it14_c3;c07, c09, c10
+curso3;t2_ordinaria;it15_c3;c05, c12
+curso3;t2_ordinaria;it16_c3;c13
+curso3;t2_ordinaria;it17_c3;c02
+curso3;t2_ordinaria;it18_c3;c04
+curso3;t2_ordinaria;it19_c3;c10, c11
+curso3;t2_ordinaria;it20_c3;c10
+curso3;t2_ordinaria;it21_c3;c01, c03, c04
+curso3;t2_ordinaria;it22_c3;c05
+curso3;t2_ordinaria;it23_c3;c08, c12
+curso3;t2_ordinaria;it24_c3;c02, c05, c07
+curso3;t2_ordinaria;it25_c3;c08, c10
+curso3;t3_extraordinaria;it01_c3_ext;c10
+curso3;t3_extraordinaria;it02_c3_ext;c12
+curso3;t3_extraordinaria;it03_c3_ext;c12
+curso3;t3_extraordinaria;it04_c3_ext;c08, c12
+curso3;t3_extraordinaria;it05_c3_ext;c05
+curso3;t3_extraordinaria;it06_c3_ext;c07, c10
+curso3;t3_extraordinaria;it07_c3_ext;c08, c10
+curso3;t3_extraordinaria;it08_c3_ext;c06, c09
+curso3;t3_extraordinaria;it09_c3_ext;c01
+curso3;t3_extraordinaria;it10_c3_ext;c07, c10
+curso3;t3_extraordinaria;it11_c3_ext;c09, c10
+curso3;t3_extraordinaria;it12_c3_ext;c02, c05, c07
+curso3;t3_extraordinaria;it13_c3_ext;c05
+curso3;t3_extraordinaria;it14_c3_ext;c08
+curso3;t3_extraordinaria;it15_c3_ext;c05
+curso3;t3_extraordinaria;it16_c3_ext;c05, c06
+curso3;t3_extraordinaria;it17_c3_ext;c05, c12
+curso3;t3_extraordinaria;it18_c3_ext;c05, c11
+curso3;t3_extraordinaria;it19_c3_ext;c04
+curso3;t3_extraordinaria;it20_c3_ext;c13
+curso3;t3_extraordinaria;it21_c3_ext;c04
+curso3;t3_extraordinaria;it22_c3_ext;c03
+curso3;t3_extraordinaria;it23_c3_ext;c08
+curso3;t3_extraordinaria;it24_c3_ext;c07, c12
+curso3;t3_extraordinaria;it25_c3_ext;c08
+curso4;t2_ordinaria;it01_c4;c07, c11
+curso4;t2_ordinaria;it02_c4;c09, c11
+curso4;t2_ordinaria;it03_c4;c07, c10
+curso4;t2_ordinaria;it04_c4;c05
+curso4;t2_ordinaria;it05_c4;c08
+curso4;t2_ordinaria;it06_c4;c07, c10
+curso4;t2_ordinaria;it07_c4;c12
+curso4;t2_ordinaria;it08_c4;c08, c12
+curso4;t2_ordinaria;it09_c4;c12
+curso4;t2_ordinaria;it10_c4;c07, c10
+curso4;t2_ordinaria;it11_c4;c08, c09, c10
+curso4;t2_ordinaria;it12_c4;c07, c11
+curso4;t2_ordinaria;it13_c4;c10
+curso4;t2_ordinaria;it14_c4;c05, c12
+curso4;t2_ordinaria;it15_c4;c04
+curso4;t2_ordinaria;it16_c4;c13
+curso4;t2_ordinaria;it17_c4;c02
+curso4;t2_ordinaria;it18_c4;c04
+curso4;t2_ordinaria;it19_c4;c11
+curso4;t2_ordinaria;it20_c4;c01, c03
+curso4;t2_ordinaria;it21_c4;c01
+curso4;t2_ordinaria;it22_c4;c05
+curso4;t2_ordinaria;it23_c4;c06
+curso4;t2_ordinaria;it24_c4;c08, c12
+curso4;t2_ordinaria;it25_c4;c02, c05, c07
+curso4;t3_extraordinaria;it01_c4_ext;c01
+curso4;t3_extraordinaria;it02_c4_ext;c03
+curso4;t3_extraordinaria;it03_c4_ext;c08
+curso4;t3_extraordinaria;it04_c4_ext;c02, c05, c07
+curso4;t3_extraordinaria;it05_c4_ext;c04
+curso4;t3_extraordinaria;it06_c4_ext;c13
+curso4;t3_extraordinaria;it07_c4_ext;c04, c06
+curso4;t3_extraordinaria;it08_c4_ext;c02, c06, c05
+curso4;t3_extraordinaria;it09_c4_ext;c05, c06
+curso4;t3_extraordinaria;it10_c4_ext;c04
+curso4;t3_extraordinaria;it11_c4_ext;c05
+curso4;t3_extraordinaria;it12_c4_ext;c02
+curso4;t3_extraordinaria;it13_c4_ext;c02, c05
+curso4;t3_extraordinaria;it14_c4_ext;c08
+curso4;t3_extraordinaria;it15_c4_ext;c07, c10
+curso4;t3_extraordinaria;it16_c4_ext;c07, c11
+curso4;t3_extraordinaria;it17_c4_ext;c05, c11
+curso4;t3_extraordinaria;it18_c4_ext;c09, c12
+curso4;t3_extraordinaria;it19_c4_ext;c12
+curso4;t3_extraordinaria;it20_c4_ext;c08, c12
+curso4;t3_extraordinaria;it21_c4_ext;c08, c10
+curso4;t3_extraordinaria;it22_c4_ext;c09, c10
+curso4;t3_extraordinaria;it23_c4_ext;c06
+curso4;t3_extraordinaria;it24_c4_ext;c07
+curso4;t3_extraordinaria;it25_c4_ext;c10, c11, c12
+curso5;t2_ordinaria;it01_c5;c07, c11
+curso5;t2_ordinaria;it02_c5;c09
+curso5;t2_ordinaria;it03_c5;c07, c10
+curso5;t2_ordinaria;it04_c5;c05
+curso5;t2_ordinaria;it05_c5;c07, c10
+curso5;t2_ordinaria;it06_c5;c07, c10
+curso5;t2_ordinaria;it07_c5;c07, c12
+curso5;t2_ordinaria;it08_c5;c08, c12
+curso5;t2_ordinaria;it09_c5;c12
+curso5;t2_ordinaria;it10_c5;c07, c10
+curso5;t2_ordinaria;it11_c5;c07, c09, c10
+curso5;t2_ordinaria;it12_c5;c07, c11
+curso5;t2_ordinaria;it13_c5;c05, c11
+curso5;t2_ordinaria;it14_c5;c04
+curso5;t2_ordinaria;it15_c5;c10
+curso5;t2_ordinaria;it16_c5;c03
+curso5;t2_ordinaria;it17_c5;c06, c07
+curso5;t2_ordinaria;it18_c5;c05
+curso5;t2_ordinaria;it19_c5;c13
+curso5;t2_ordinaria;it20_c5;c09
+curso5;t2_ordinaria;it21_c5;c02, c05, c07, c12
+curso5;t2_ordinaria;it22_c5;c04
+curso5;t2_ordinaria;it23_c5;c01
+curso5;t2_ordinaria;it24_c5;c02, c05, c07
+curso5;t2_ordinaria;it25_c5;c02
+curso5;t3_extraordinaria;it01_c5_ext;c07, c10
+curso5;t3_extraordinaria;it02_c5_ext;c09, c10
+curso5;t3_extraordinaria;it03_c5_ext;c05, c08, c10
+curso5;t3_extraordinaria;it04_c5_ext;c07, c11
+curso5;t3_extraordinaria;it05_c5_ext;c07, c10
+curso5;t3_extraordinaria;it06_c5_ext;c07, c10
+curso5;t3_extraordinaria;it07_c5_ext;c01
+curso5;t3_extraordinaria;it08_c5_ext;c03
+curso5;t3_extraordinaria;it09_c5_ext;c08, c10
+curso5;t3_extraordinaria;it10_c5_ext;c08, c10
+curso5;t3_extraordinaria;it11_c5_ext;c07, c10
+curso5;t3_extraordinaria;it12_c5_ext;c07, c10
+curso5;t3_extraordinaria;it13_c5_ext;c07, c12
+curso5;t3_extraordinaria;it14_c5_ext;c12
+curso5;t3_extraordinaria;it15_c5_ext;c08, c12
+curso5;t3_extraordinaria;it16_c5_ext;c07, c08, c11
+curso5;t3_extraordinaria;it17_c5_ext;c01
+curso5;t3_extraordinaria;it18_c5_ext;c13
+curso5;t3_extraordinaria;it19_c5_ext;c06, c07, c10
+curso5;t3_extraordinaria;it20_c5_ext;c05
+curso5;t3_extraordinaria;it21_c5_ext;c05
+curso5;t3_extraordinaria;it22_c5_ext;c02
+curso5;t3_extraordinaria;it23_c5_ext;c04
+curso5;t3_extraordinaria;it24_c5_ext;c02, c04
+curso5;t3_extraordinaria;it25_c5_ext;c02, c05, c07
